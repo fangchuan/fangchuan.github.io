@@ -48,9 +48,10 @@ I welcome research discussions and collaborations — please don't hesitate to r
 ## 📢 News
 
 <ul class="compact-list news-list">
+  <li><span>[2026-12]</span> One paper about Agentic Scene Generation (<a href="https://arxiv.org/abs/2605.14963">SpatialFactory</a>) was accepted to <strong>ICLR</strong> 2027.</li>
   <li><span>[2026-09]</span> One paper about Panoramic Stereo Matching (<a href="https://arxiv.org/abs/2605.14963">H-OmniStereo</a>) was accepted to <strong>RAL</strong> 2026.</li>
   <li><span>[2026-07]</span> One paper about Controllable Video World Model (<a href="https://fangchuan.github.io/SpatialCrafter/">SpatialCrafter</a>) was accepted to <strong>SIGGRAPH Asia</strong> 2026.</li>
-  <li><span>[2026-07]</span> One paper about Visual-Language-Navigation (<a href="https://arxiv.org/pdf/2406.01467">GeoDream</a>) was accepted to <strong>ACMMM</strong> 2026.</li>
+  <li><span>[2026-07]</span> One paper about Visual-Language-Navigation (<a href="https://dl.acm.org/doi/10.1145/3767308.3836555">GeoDream</a>) was accepted to <strong>ACMMM</strong> 2026.</li>
   <li><span>[2026-06]</span> One paper about structured indoor modeling with LLMs (<a href="https://github.com/JIANG-CX/H-OmniStereo">SceneSpinner</a>) was accepted to <strong>ECCV</strong> 2026.</li>
   <li><span>[2025-11]</span> One paper about layout-guided 3D indoor scene generation (<a href="https://manycore-research.github.io/SpatialGen/">SpatialGen</a>) was accepted to <strong>3DV</strong> 2026.</li>
   <li><span>[2025-09]</span> One paper about structured indoor modeling with LLMs (<a href="https://manycore-research.github.io/SpatialLM/">SpatialLM</a>) was accepted to <strong>NeurIPS</strong> 2025.</li>
@@ -65,6 +66,18 @@ I welcome research discussions and collaborations — please don't hesitate to r
 ## 📑 Selected Publications [[Google Scholar](https://scholar.google.com/citations?user=cBUlGS8AAAAJ)]
 
 <p><em>*: equal contribution</em></p>
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICLR 2027</div><img src="images/spatialcrafter-teaser.jpg" alt="SpatialCrafter teaser"></div></div>
+<div class="paper-box-text" markdown="1">
+
+■ [SpatialFactory: Unleashing MLLM Spatial Intelligence for Compositional Scene Synthesis](https://fangchuan.github.io/SpatialCrafter)
+Tongyuan Bai, Junhao Zhong, Ye Wang, **Chuan Fang**, Zhaohua Zheng, Yilin Wang, Zihan Zhou, Rui Ma
+
+*ACM ICLR 2027*
+<p class="paper-links"><a href="https://arxiv.org/pdf/2608.27073">[arXiv]</a> <a class="github-repo-link" href="https://github.com/fangchuan/SpatialCrafter" data-repo="fangchuan/SpatialCrafter"><i class="fab fa-github" aria-hidden="true"></i> GitHub <span class="github-stars" data-repo="fangchuan/SpatialCrafter">-- stars</span></a></p>
+
+TL;DR: SpatialFactory unleashes the spatial intelligence of MLLMs for compositional scene synthesis, enabling the generation of complex 3D scenes from textual descriptions.
+
 
 <div class="paper-box"><div class="paper-box-image"><div><div class="badge">SIGGRAPH Asia 2026</div><img src="images/spatialcrafter-teaser.jpg" alt="SpatialCrafter teaser"></div></div>
 <div class="paper-box-text" markdown="1">
@@ -83,7 +96,7 @@ TL;DR: SpatialCrafter builds generative 3D proxies from a single image to enable
 <div class="paper-box"><div class="paper-box-image"><div><div class="badge">ACMMM 2026</div><img src="images/geodream-teaser.png" alt="GeoDream teaser"></div></div>
 <div class="paper-box-text" markdown="1">
 
-■ [Dreaming the Physical World: A Geometry-Aware Generative World Model for Vision-and-Language Navigation](https://arxiv.org/abs/2605.14963)
+■ [Dreaming the Physical World: A Geometry-Aware Generative World Model for Vision-and-Language Navigation](https://dl.acm.org/doi/10.1145/3767308.3836555)
 
 Yu Zhong, Zihao Zhang, Rui Zhang, Lingdong Huang, Shuo Wang, **Chuan Fang**, Xishan Zhang, Jiaming Guo, Shaohui Peng, Di Huang, Yanyang Yan, Xing Hu
 
