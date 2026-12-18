@@ -77,6 +77,7 @@ Tongyuan Bai, Junhao Zhong, Ye Wang, **Chuan Fang**, Zhaohua Zheng, Yilin Wang, 
 <p class="paper-links"><a href="https://arxiv.org/pdf/2608.27073">[arXiv]</a> <a class="github-repo-link" href="https://github.com/fangchuan/SpatialCrafter" data-repo="fangchuan/SpatialCrafter"><i class="fab fa-github" aria-hidden="true"></i> GitHub <span class="github-stars" data-repo="fangchuan/SpatialCrafter">-- stars</span></a></p>
 
 TL;DR: SpatialFactory unleashes the spatial intelligence of MLLMs for compositional scene synthesis, enabling the generation of complex 3D scenes from textual descriptions.
+</div></div>
 
 
 <div class="paper-box"><div class="paper-box-image"><div><div class="badge">SIGGRAPH Asia 2026</div><img src="images/spatialcrafter-teaser.jpg" alt="SpatialCrafter teaser"></div></div>
